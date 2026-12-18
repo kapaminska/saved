@@ -29,5 +29,6 @@ pnpm-debug.log*
 
 # claude code skills & config
 .claude/skills/
+.cursor/skills/
 .claude/.10x-cli-manifest.json
 .mcp.json
